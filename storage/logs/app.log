@@ -1,0 +1,95 @@
+[2025-08-09 12:29:38] [INFO] [User:guest] [Client:1] Super admin logged out: admin@itsahayata.com 
+[2025-08-09 12:30:26] [INFO] [User:1] [Client:1] User logged in: admin@demo.com 
+[2025-08-09 12:32:44] [INFO] [User:1] [Client:1] New student created: Ankit Kumar Gupta (Roll: 1) 
+[2025-08-09 12:33:02] [INFO] [User:guest] [Client:1] User logged out: admin@demo.com 
+[2025-08-09 12:33:07] [INFO] [User:2] [Client:1] User logged in: admin@itsahayata.com 
+[2025-08-09 12:33:16] [WARNING] [User:2] [Client:1] Unauthorized admin/teacher access attempt by user ID: 2 
+[2025-08-09 12:33:40] [INFO] [User:guest] [Client:1] User logged out: admin@itsahayata.com 
+[2025-08-09 12:33:52] [INFO] [User:1] [Client:1] User logged in: admin@demo.com 
+[2025-08-09 12:39:28] [INFO] [User:guest] [Client:1] User logged out: admin@demo.com 
+[2025-08-09 12:39:37] [WARNING] [User:guest] [Client:1] Failed super admin login attempt: admin@demo.com 
+[2025-08-09 12:39:45] [WARNING] [User:guest] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 12:39:58] [INFO] [User:guest] [Client:1] Super admin logged in: admin@itsahayata.com 
+[2025-08-09 12:59:56] [INFO] [User:1] [Client:1] User logged in: admin@demo.com 
+[2025-08-09 13:01:36] [INFO] [User:1] [Client:1] New teacher created: Ankit Kumar Gupta (ID: 1) 
+[2025-08-09 13:20:39] [ERROR] [User:1] [Client:1] Failed to create client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 13:26:45] [INFO] [User:1] [Client:1] Client updated: Demo Institute by Super Admin 
+[2025-08-09 13:46:15] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 13:46:15] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:00:18] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:00:18] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:02:05] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:02:05] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:04:39] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:04:39] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:14:16] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:14:16] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:19:26] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:19:26] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:21:27] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:21:27] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[HY000]: General error: 1901 Function or expression 'select ...' cannot be used in the GENERATED ALWAYS AS clause of `percentage` 
+[2025-08-09 14:23:53] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'admin_name' in 'field list' 
+[2025-08-09 14:23:53] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'admin_name' in 'field list' 
+[2025-08-09 14:24:20] [ERROR] [User:1] [Client:1] Client provisioning failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'admin_name' in 'field list' 
+[2025-08-09 14:24:20] [ERROR] [User:1] [Client:1] Client creation failed: Failed to provision client: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'admin_name' in 'field list' 
+[2025-08-09 14:32:40] [INFO] [User:1] [Client:1] Client provisioned successfully: JB KNOWLEDGE PARK with database: client_jb_com_1754730158 
+[2025-08-09 14:32:42] [INFO] [User:1] [Client:1] New client provisioned: JB KNOWLEDGE PARK with database: client_jb_com_1754730158 
+[2025-08-09 14:42:08] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:08] [INFO] [User:guest] [Client:1] User logged out: admin@demo.com 
+[2025-08-09 14:42:14] [INFO] [User:1] [Client:1] User logged in: admin@demo.com 
+[2025-08-09 14:42:14] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:16] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:19] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:23] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:24] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:26] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:27] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:29] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:31] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:33] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 14:42:33] [INFO] [User:guest] [Client:1] User logged out: admin@demo.com 
+[2025-08-09 16:17:26] [INFO] [User:guest] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:26] [INFO] [User:1] [Client:1] User logged in: admin@demo.com 
+[2025-08-09 16:44:26] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:31] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:34] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:36] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:38] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:44] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:45] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:48] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:53] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:44:54] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:45:22] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:45:26] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:45:28] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:45:48] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 16:45:49] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:43] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:45] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:47] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:51] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:53] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:55] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:56] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:00:57] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 17:01:21] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:41:11] [INFO] [User:1] [Client:1] Super admin logged out: admin@itsahayata.com 
+[2025-08-09 23:41:20] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:41:24] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:41:40] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:41:47] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:42:48] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@demo.com 
+[2025-08-09 23:42:49] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@demo.com 
+[2025-08-09 23:42:55] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@demo.com 
+[2025-08-09 23:43:01] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 23:43:07] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 23:43:31] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:43:31] [INFO] [User:guest] [Client:1] User logged out: admin@demo.com 
+[2025-08-09 23:43:37] [INFO] [User:1] [Client:1] User logged in: admin@demo.com 
+[2025-08-09 23:43:37] [INFO] [User:1] [Client:1] TenantManager initialized successfully 
+[2025-08-09 23:44:08] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 23:44:15] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 23:44:27] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 23:44:46] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
+[2025-08-09 23:45:35] [WARNING] [User:1] [Client:1] Failed super admin login attempt: admin@itsahayata.com 
